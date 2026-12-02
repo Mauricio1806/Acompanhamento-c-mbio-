@@ -1,54 +1,12 @@
 {
   "meta": {
     "periodo_dias": 90,
-    "total_registros": 18,
-    "data_inicio": "2026-09-01",
-    "data_fim": "2026-11-01",
-    "timestamp": "2026-11-01T18:20:03"
+    "total_registros": 17,
+    "data_inicio": "2026-10-01",
+    "data_fim": "2026-12-02",
+    "timestamp": "2026-12-02T11:40:43"
   },
   "serie_temporal": [
-    {
-      "data": "2026-09-01",
-      "ptax": 5.9785,
-      "casas": {
-        "salvador-cambio-itaigara": {
-          "nome": "Salvador Cambio (corresp. Daycoval)",
-          "valor_venda": 6.41,
-          "custo_efetivo": 6.4805,
-          "spread_ptax": 7.22
-        },
-        "confidence-salvador-shopping": {
-          "nome": "Travelex Confidence - Salvador Shopping",
-          "valor_venda": 6.2786,
-          "custo_efetivo": 6.3477,
-          "spread_ptax": 5.02
-        },
-        "confidence-shopping-barra": {
-          "nome": "Travelex Confidence - Shopping Barra",
-          "valor_venda": 6.2786,
-          "custo_efetivo": 6.3477,
-          "spread_ptax": 5.02
-        },
-        "confidence-shopping-bahia": {
-          "nome": "Travelex Confidence - Shopping da Bahia",
-          "valor_venda": 6.2786,
-          "custo_efetivo": 6.3477,
-          "spread_ptax": 5.02
-        },
-        "confidence-paralela": {
-          "nome": "Travelex Confidence - Paralela",
-          "valor_venda": 6.2786,
-          "custo_efetivo": 6.3477,
-          "spread_ptax": 5.02
-        },
-        "confidence-aeroporto-ssa": {
-          "nome": "Travelex Confidence - Aeroporto SSA",
-          "valor_venda": 6.2786,
-          "custo_efetivo": 6.3477,
-          "spread_ptax": 5.02
-        }
-      }
-    },
     {
       "data": "2026-10-01",
       "ptax": 5.8495,
@@ -130,6 +88,42 @@
           "valor_venda": 6.3633,
           "custo_efetivo": 6.4333,
           "spread_ptax": 5.14
+        }
+      }
+    },
+    {
+      "data": "2026-12-02",
+      "ptax": 6.0553,
+      "casas": {
+        "confidence-salvador-shopping": {
+          "nome": "Travelex Confidence - Salvador Shopping",
+          "valor_venda": 6.3547,
+          "custo_efetivo": 6.4246,
+          "spread_ptax": 4.94
+        },
+        "confidence-shopping-barra": {
+          "nome": "Travelex Confidence - Shopping Barra",
+          "valor_venda": 6.3547,
+          "custo_efetivo": 6.4246,
+          "spread_ptax": 4.94
+        },
+        "confidence-shopping-bahia": {
+          "nome": "Travelex Confidence - Shopping da Bahia",
+          "valor_venda": 6.3547,
+          "custo_efetivo": 6.4246,
+          "spread_ptax": 4.94
+        },
+        "confidence-paralela": {
+          "nome": "Travelex Confidence - Paralela",
+          "valor_venda": 6.3547,
+          "custo_efetivo": 6.4246,
+          "spread_ptax": 4.94
+        },
+        "confidence-aeroporto-ssa": {
+          "nome": "Travelex Confidence - Aeroporto SSA",
+          "valor_venda": 6.3547,
+          "custo_efetivo": 6.4246,
+          "spread_ptax": 4.94
         }
       }
     }
